@@ -1,148 +1,30 @@
-<div align="center">
-
-<!-- ═══════════════════════════ 1. ANIMATED BANNER ═══════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0E14,100:1A1F2B&height=200&section=header&text=Rishabh%20Prajapati&fontSize=48&fontColor=FFB000&fontAlignY=35&desc=Aspiring%20Data%20Analyst%20%7C%20Python%20%2B%20Machine%20Learning&descAlignY=55&descSize=18&descColor=E6EDF3&animation=fadeIn" width="100%" />
-
-<!-- ═══════════════════════════ 2. TYPING SVG ═══════════════════════════ -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=FFB000&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+rishabh_prajapati;%24+role+%E2%86%92+aspiring+data+analyst;%24+stack+%E2%86%92+python+%7C+sql+%7C+power+bi+%7C+ml;%24+building+%E2%86%92+machine+learning+%2B+solving+dsa;%24+status+%E2%86%92+open+to+opportunities)](https://git.io/typing-svg)
-
-<!-- ═══════════════════════════ 3. INFO BADGES ═══════════════════════════ -->
-![Degree](https://img.shields.io/badge/🎓_MCA-Lakshmi_Narain_College_of_Tech-0A0E14?style=flat-square&labelColor=0A0E14&color=FFB000)
-![Location](https://img.shields.io/badge/📍-Bhopal,_Madhya_Pradesh,_India-0A0E14?style=flat-square&labelColor=0A0E14&color=FFB000)
-![Domain](https://img.shields.io/badge/🎯_Domain-Data_Science-0A0E14?style=flat-square&labelColor=0A0E14&color=FFB000)
-
-<!-- ═══════════════════════════ 4. CTA BUTTONS ═══════════════════════════ -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0E14?style=for-the-badge&logo=linkedin&logoColor=FFB000)](https://linkedin.com/in/rishabhprajapati1606/)
-[![Email](https://img.shields.io/badge/Email-0A0E14?style=for-the-badge&logo=gmail&logoColor=FFB000)](mailto:rishabhyt.1617@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0E14?style=for-the-badge&logo=github&logoColor=FFB000)](https://github.com/rishabh-1617)
-[![Instagram](https://img.shields.io/badge/Instagram-0A0E14?style=for-the-badge&logo=instagram&logoColor=FFB000)](https://instagram.com/rishabh.youknow)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0A0E14?style=for-the-badge&logo=leetcode&logoColor=FFB000)](https://leetcode.com/rishabh1617)
-
-<!-- ═══════════════════════════ 5. PROFILE STATS ═══════════════════════════ -->
-![Profile Views](https://komarev.com/ghpvc/?username=rishabh-1617&color=FFB000&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/rishabh-1617?style=flat-square&color=FFB000&labelColor=0A0E14)
-![Stars](https://img.shields.io/github/stars/rishabh-1617?style=flat-square&color=FFB000&labelColor=0A0E14)
-
-</div>
-
-<br>
-
-## 👋 About Me
-
-Analytical, motivated data enthusiast specializing in **Python, SQL, and Power BI**. Currently pursuing my MCA and building hands-on machine learning projects, with a focus on turning raw data into decisions that matter. Looking to start my career as a Data Analyst / Python Developer.
-
-| | |
-|---|---|
-| **Role** | Aspiring Data Analyst |
-| **Experience** | Fresher (MCA student, graduating 2027) |
-| **Domain** | Data Science |
-| **Stack** | Python, SQL, Power BI, Machine Learning, Pandas, NumPy, Matplotlib |
-| **Open to** | Python Developer, Data Analyst roles |
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter)
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-0A0E14?style=for-the-badge&color=FFB000&labelColor=0A0E14)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-0A0E14?style=for-the-badge&color=FFB000&labelColor=0A0E14)
-![Data Visualization](https://img.shields.io/badge/Data_Visualization-0A0E14?style=for-the-badge&color=FFB000&labelColor=0A0E14)
-
-</div>
-
----
-
-## 📊 Expertise
-
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| Python | Intermediate | Pandas, NumPy, Matplotlib for data wrangling & analysis |
-| SQL | Intermediate | Querying and extracting insights from relational data |
-| Power BI | Intermediate | Building dashboards and interactive visualizations |
-| Machine Learning | Intermediate | Scikit-learn, classification models, model evaluation |
-| Data Interpretation | Strong | Translating raw data into actionable insights |
-
----
-
-## 🎯 Featured Projects
-
-**Predicting Sonar Rocks Against Mines** *(Machine Learning Project)*
-
-Python • Pandas • Scikit-learn
-
-Developed a predictive classifier that distinguishes between rocks and mines using sonar signal data, built on 60 distinct sonar signal features.
-
-🔗 Result: Random Forest ensemble model achieved **98.76% accuracy** in final evaluation
-
----
-
-## 🏆 Achievements
-
-| Achievement | Detail |
-|---|---|
-| 🏅 98.76% Model Accuracy | Random Forest classifier — Sonar Rocks vs Mines project |
-| 🏅 Deloitte Job Simulation | Completed Data Analytics simulation on Forage, Oct 2025 |
-| 🏅 Google AI Agents Intensive | Completed 5-day intensive course, Dec 2025 |
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-[![MCA](https://img.shields.io/badge/MCA-Lakshmi_Narain_College_of_Technology_(Expected_2027)-0A0E14?style=for-the-badge&color=FFB000&labelColor=0A0E14)]()
-[![BCA](https://img.shields.io/badge/BCA_(Hons)-Bundelkhand_University_%7C_CGPA_7.87-0A0E14?style=for-the-badge&color=FFB000&labelColor=0A0E14)]()
-
-</div>
-
----
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-rishabh1617-0A0E14?style=for-the-badge&logo=leetcode&logoColor=FFB000&labelColor=0A0E14)](https://leetcode.com/rishabh1617)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/rishabh-1617/rishabh-1617/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-## 📌 Current Focus
-
-| | |
-|---|---|
-| **Learning** | Machine Learning, Python DSA |
-| **Building** | Sonar Rocks vs Mines classifier (iterating on model performance) |
-| **Exploring** | Advanced Power BI dashboarding |
-| **Open to** | Python Developer, Data Analyst |
-
----
-
-<div align="center">
-
-## 📬 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0E14?style=for-the-badge&logo=linkedin&logoColor=FFB000)](https://linkedin.com/in/rishabhprajapati1606/)
-[![Email](https://img.shields.io/badge/Email-0A0E14?style=for-the-badge&logo=gmail&logoColor=FFB000)](mailto:rishabhyt.1617@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0E14?style=for-the-badge&logo=github&logoColor=FFB000)](https://github.com/rishabh-1617)
-[![Instagram](https://img.shields.io/badge/Instagram-0A0E14?style=for-the-badge&logo=instagram&logoColor=FFB000)](https://instagram.com/rishabh.youknow)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0A0E14?style=for-the-badge&logo=leetcode&logoColor=FFB000)](https://leetcode.com/rishabh1617)
-
-*"Data doesn't speak for itself — someone has to translate it."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,100:1A1F2B&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="RISHABH, GenAI · Agentic AI, Bhopal, India"></picture>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-me-dark.svg"><img src="profile/cards/about-me-light.svg" width="100%" alt="About me: MCA student at LNCT Bhopal, graduating in 2027. I build with GenAI and agentic AI: LLM apps, agents and LangChain. My base is Python, SQL, Power BI and machine learning. Looking for AI engineering roles and internships."></picture>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Journey: feat: build ContextCraft, a simple LLM chatbot (today); learn: AI engineering, one step at a time (this week); fix: remove data leakage from my sonar classifier (Oct 2026); init: start BCA (Hons), Bundelkhand University (2022)"></picture>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, Pandas, NumPy, scikit-learn, Matplotlib, Power BI, Excel, LangChain, Agentic AI, GenAI, Jupyter, Git, Django, FastAPI, Docker"></picture>
+</p>
+<p align="center">
+<a href="https://leetcode.com/u/rishabh1617/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="100%" alt="LeetCode as of 1 Jan 2027: 229 Python3, 19 PostgreSQL, 7 Pandas problems solved, rank 656884"></picture></a>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Plane game on the contribution graph: 872 contributions in the past year, current streak 0 days, longest 13 days"></picture>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
+<p align="center">
+<a href="https://github.com/rishabh-1617?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Cortex AI Agent: My flagship AI agent project (in progress)."></picture></a> <a href="https://github.com/rishabh-1617/Predicting_Sonar_Rocks_Against_Mines"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="Predicting_Sonar_Rocks_Against_Mines: Sonar classifier comparing six models with leakage-free evaluation."></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/rishabh-1617/Adaptive_Integer_Sort"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Adaptive_Integer_Sort: Integer sorting that picks a method based on the input."></picture></a> <a href="https://github.com/rishabh-1617?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="ContextCraft: LLM chatbot with conversation memory, using the Grok API (in progress)."></picture></a>
+</p>
+<p align="center">
+<a href="https://instagram.com/rishabh.youknow"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="18.5%" alt="Instagram"></picture></a> <a href="https://github.com/rishabh-1617"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="18.5%" alt="GitHub"></picture></a> <a href="https://linkedin.com/in/rishabhprajapati1606/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="18.5%" alt="LinkedIn"></picture></a> <a href="mailto:rishabhyt.1617@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="18.5%" alt="Email"></picture></a> <a href="https://leetcode.com/u/rishabh1617/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-5-dark.svg"><img src="profile/cards/link-5-light.svg" width="18.5%" alt="LeetCode"></picture></a>
+</p>

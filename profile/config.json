@@ -1,0 +1,293 @@
+{
+  "username": "rishabh-1617",
+  "name": "RISHABH",
+  "role": "GenAI · Agentic AI",
+  "location": "Bhopal, India",
+  "photo": {
+    "file": "photo.png",
+    "outline": [
+      [
+        239,
+        131
+      ],
+      [
+        241,
+        87
+      ],
+      [
+        262,
+        50
+      ],
+      [
+        300,
+        26
+      ],
+      [
+        345,
+        18
+      ],
+      [
+        385,
+        31
+      ],
+      [
+        422,
+        50
+      ],
+      [
+        437,
+        75
+      ],
+      [
+        431,
+        102
+      ],
+      [
+        441,
+        122
+      ],
+      [
+        427,
+        150
+      ],
+      [
+        407,
+        162
+      ],
+      [
+        397,
+        177
+      ],
+      [
+        395,
+        190
+      ],
+      [
+        382,
+        215
+      ],
+      [
+        367,
+        232
+      ],
+      [
+        350,
+        260
+      ],
+      [
+        347,
+        277
+      ],
+      [
+        395,
+        320
+      ],
+      [
+        450,
+        340
+      ],
+      [
+        467,
+        365
+      ],
+      [
+        487,
+        450
+      ],
+      [
+        512,
+        580
+      ],
+      [
+        492,
+        650
+      ],
+      [
+        477,
+        723
+      ],
+      [
+        55,
+        723
+      ],
+      [
+        20,
+        640
+      ],
+      [
+        2,
+        565
+      ],
+      [
+        20,
+        475
+      ],
+      [
+        55,
+        350
+      ],
+      [
+        67,
+        300
+      ],
+      [
+        92,
+        292
+      ],
+      [
+        200,
+        267
+      ],
+      [
+        236,
+        245
+      ],
+      [
+        247,
+        237
+      ],
+      [
+        250,
+        210
+      ],
+      [
+        240,
+        185
+      ],
+      [
+        237,
+        160
+      ],
+      [
+        242,
+        140
+      ]
+    ]
+  },
+  "about": [
+    {
+      "message": "feat: build ContextCraft, a simple LLM chatbot",
+      "date": "today"
+    },
+    {
+      "message": "learn: AI engineering, one step at a time",
+      "date": "this week"
+    },
+    {
+      "message": "fix: remove data leakage from my sonar classifier",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "init: start BCA (Hons), Bundelkhand University",
+      "date": "2022"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "scikit-learn",
+    "Matplotlib",
+    "Power BI",
+    "Excel",
+    "LangChain",
+    "Agentic AI",
+    "GenAI",
+    "Jupyter",
+    "Git",
+    "Django",
+    "FastAPI",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "Cortex",
+      "title": "Cortex AI Agent",
+      "link": "https://github.com/rishabh-1617?tab=repositories",
+      "description": "My flagship AI agent project (in progress).",
+      "tags": [
+        "Agentic AI",
+        "GenAI"
+      ]
+    },
+    {
+      "name": "Predicting_Sonar_Rocks_Against_Mines",
+      "link": "https://github.com/rishabh-1617/Predicting_Sonar_Rocks_Against_Mines",
+      "description": "Sonar classifier comparing six models with leakage-free evaluation.",
+      "language": "Python",
+      "tags": [
+        "scikit-learn",
+        "ML"
+      ]
+    },
+    {
+      "name": "Adaptive_Integer_Sort",
+      "link": "https://github.com/rishabh-1617/Adaptive_Integer_Sort",
+      "description": "Integer sorting that picks a method based on the input.",
+      "language": "Python",
+      "tags": [
+        "algorithms",
+        "CI"
+      ]
+    },
+    {
+      "name": "ContextCraft",
+      "link": "https://github.com/rishabh-1617?tab=repositories",
+      "description": "LLM chatbot with conversation memory, using the Grok API (in progress).",
+      "language": "Python",
+      "tags": [
+        "GenAI",
+        "LLM"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/rishabh.youknow"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rishabh-1617"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/rishabhprajapati1606/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:rishabhyt.1617@gmail.com"
+    },
+    {
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/rishabh1617/"
+    }
+  ],
+  "leetcode": {
+    "asOf": "1 Jan 2027",
+    "rank": 656884,
+    "solved": [
+      [
+        "Python3",
+        229
+      ],
+      [
+        "PostgreSQL",
+        19
+      ],
+      [
+        "Pandas",
+        7
+      ]
+    ],
+    "badge": "100 Days Badge 2026",
+    "url": "https://leetcode.com/u/rishabh1617/"
+  },
+  "aboutMe": [
+    "MCA student at LNCT Bhopal, graduating in 2027.",
+    "I build with GenAI and agentic AI: LLM apps, agents and LangChain.",
+    "My base is Python, SQL, Power BI and machine learning.",
+    "Looking for AI engineering roles and internships."
+  ],
+  "journeyTitle": "My journey so far"
+}
