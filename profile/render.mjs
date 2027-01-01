@@ -9,14 +9,11 @@ const require = createRequire(import.meta.url);
 const here = new URL('./', import.meta.url);
 const cfg = JSON.parse(await readFile(new URL('config.json', here)));
 
-const themes = {
-  light: { card: '#EEF3FA', border: '#B8D4F0', text: '#080F1D', dim: '#47607F',
-    sq: ['#DCE5F0', '#B8D4F0', '#7FCFD4', '#1F9EA3', '#12506B'],
-    face: ['#C3D7EE', '#A4C6E4', '#74C3CD', '#42A9B5', '#1F8792', '#145F78', '#080F1D'] },
-  dark: { card: '#080F1D', border: '#1C2C47', text: '#DCE5F0', dim: '#8FA9C9',
-    sq: ['#101B30', '#1D3557', '#24707E', '#42C6C9', '#B8D4F0'],
-    face: ['#1D3557', '#275078', '#24707E', '#2F9BA4', '#42C6C9', '#B8D4F0', '#EEF5FF'] },
-};
+// one dark palette for both of GitHub's modes
+const palette = { card: '#16181D', panel: '#22262E', head: '#8AB4D8', text: '#F2F4F7', dim: '#AAB3BE', border: '#3B424D', high: '#C7D9E8',
+  sq: ['#22262E', '#3B424D', '#5A6B80', '#8AB4D8', '#C7D9E8'],
+  face: ['#3B424D', '#4A5668', '#5A6B80', '#6E8FAE', '#8AB4D8', '#C7D9E8', '#F2F4F7'] };
+const themes = { light: palette, dark: palette };
 
 // ---------- data (sample if nothing was fetched) ----------
 function sample() {
@@ -44,7 +41,7 @@ const rect = (x, y, w, h, fill, extra = '') => `<rect x="${n(x)}" y="${n(y)}" wi
 const anim = (delay, cls = 'pop') => `class="${cls}" style="animation-delay:${n(delay)}s"`;
 
 // A card collects the characters it uses, so each font is subset to exactly those.
-async function card(w, h, theme, label, draw, isSample = false) {
+async function card(w, h, theme, label, draw, isSample = false, bg) {
   const c = themes[theme];
   const used = { 400: new Set(), 700: new Set() };
   const text = (x, y, str, size = 20, { fill = c.text, weight = 400, anchor = 'start', extra = '' } = {}) => {
@@ -70,7 +67,7 @@ async function card(w, h, theme, label, draw, isSample = false) {
 @keyframes sweep{0%{opacity:0}2%{opacity:.75}5%,100%{opacity:0}}
 @keyframes draw{0%{stroke-dashoffset:1}25%,90%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}"><style>${css}</style><rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="18" fill="${c.card}" stroke="${c.border}" stroke-width="2"/>${body}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}"><style>${css}</style><rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="18" fill="${bg ?? c.card}" stroke="${c.border}" stroke-width="2"/>${body}</svg>`;
 }
 
 // ---------- logos ----------
@@ -123,13 +120,14 @@ const GLYPHS = Object.fromEntries(('A01110100011000111111100011000110001 B111101
   '001110100011001110101110011000101110 100100011000010000100001000010001110 201110100010000100010001000100011111 311110000010000101110000010000111110 400010001100101010010111110001000010 511111100001111000001000011000101110 600110010001000011110100011000101110 711111000010001000100010000100001000 801110100011000101110100011000101110 901110100011000101111000010001001100').split(' ').map(g => [g[0], g.slice(1)]));
 
 // ---------- cards ----------
+const rule = (c, x1, x2, y) => `<path d="M${x1} ${y}H${x2}" stroke="${c.border}" stroke-width="1"/>`;
 const header = theme => card(1280, 420, theme, `${cfg.name}, ${cfg.role}, ${cfg.location}`, (c, text) => {
   const size = Math.min(390 / face.rows, 390 / COLS);
   // squares are grouped by diagonal, so the ripple needs far fewer animations
   const bands = [];
   face.values.forEach((v, i) => {
     const x = i % COLS, y = Math.floor(i / COLS);
-    const fill = v === null ? c.sq[0] : c.face[theme === 'light' ? 6 - v : v];
+    const fill = v === null ? '#2A2F38' : c.face[v];
     (bands[Math.floor((x + y) / 4)] ??= []).push(rect(30 + x * size, 15 + y * size, size - 0.8, size - 0.8, fill));
   });
   let out = bands.map((b, i) => `<g ${anim(i * 0.08)}>${b.join('')}</g>`).join('');
@@ -138,25 +136,25 @@ const header = theme => card(1280, 420, theme, `${cfg.name}, ${cfg.role}, ${cfg.
   const start = Math.floor((cols - (name.length * 6 - 1)) / 2);
   for (let x = 0; x < cols; x++) for (let y = 0; y < 13; y++) {
     const h = createHash('md5').update(`${x},${y}`).digest()[0];
-    out += rect(x0 + x * s, y0 + y * s, 13, 13, c.sq[h > 205 ? 1 : 0], anim(y * 0.03 + h / 900));
+    out += rect(x0 + x * s, y0 + y * s, 13, 13, h > 205 ? c.border : '#2A2F38', anim(y * 0.03 + h / 900));
   }
   [...name].forEach((letter, li) => [...(GLYPHS[letter] ?? '')].forEach((bit, i) => {
     if (bit !== '1') return;
     const x = start + li * 6 + (i % 5), y = 3 + Math.floor(i / 5);
-    out += rect(x0 + x * s, y0 + y * s, 13, 13, c.sq[3], anim(1 + x * 0.04));
-    out += rect(x0 + x * s, y0 + y * s, 13, 13, theme === 'light' ? '#fff' : '#DCE5F0', anim(3.4 + x * 0.035, 'sweep'));
+    out += rect(x0 + x * s, y0 + y * s, 13, 13, c.text, anim(1 + x * 0.04));
+    out += rect(x0 + x * s, y0 + y * s, 13, 13, c.high, anim(3.4 + x * 0.035, 'sweep'));
   }));
-  out += text(x0, 310, cfg.role, 27, { weight: 700, extra: anim(2.4, 'fade') });
-  out += text(x0, 350, cfg.location, 22, { fill: c.dim, extra: anim(2.7, 'fade') });
+  out += text(x0, 309, cfg.role, 27, { weight: 700, extra: anim(2.2, 'fade') });
+  out += text(x0, 350, cfg.location, 22, { fill: c.dim, extra: anim(2.5, 'fade') });
   return out;
-});
+}, false, palette.panel);
 
 const aboutMe = theme => card(1280, 100 + cfg.aboutMe.length * 40, theme, 'About me: ' + cfg.aboutMe.join(' '), (c, text) =>
-  text(40, 56, 'About me', 28, { weight: 700 }) + cfg.aboutMe.map((l, i) =>
+  text(40, 52, 'About me', 28, { weight: 700, fill: c.head }) + rule(c, 40, 1240, 70) + cfg.aboutMe.map((l, i) =>
     rect(40, 88 + i * 40, 13, 13, c.sq[3], anim(i * 0.3)) + text(70, 101 + i * 40, l, 22, { extra: anim(i * 0.3 + 0.2, 'fade') })).join(''));
 
 const about = theme => card(1280, 120 + cfg.about.length * 70, theme, 'Journey: ' + cfg.about.map(a => `${a.message} (${a.date})`).join('; '), (c, text) => {
-  let out = text(40, 56, cfg.journeyTitle, 28, { weight: 700 });
+  let out = text(40, 52, cfg.journeyTitle, 28, { weight: 700, fill: c.head }) + rule(c, 40, 1240, 72);
   const end = 110 + (cfg.about.length - 1) * 70;
   out += `<path d="M54 110V${end}" stroke="${c.sq[2]}" stroke-width="4" pathLength="1" class="draw"/>`;
   cfg.about.forEach((a, i) => {
@@ -184,7 +182,7 @@ const stack = theme => {
 const leetcode = theme => {
   const l = cfg.leetcode;
   return card(1280, 240, theme, `LeetCode as of ${l.asOf}: ${l.solved.map(([k, v]) => `${v} ${k}`).join(', ')} problems solved, rank ${l.rank}`, (c, text) => {
-    let out = logo('LeetCode', 40, 30, 28, c.sq[3]) + text(82, 53, 'LeetCode', 28, { weight: 700 }) + text(1240, 53, `rank ${l.rank.toLocaleString('en-US')}`, 20, { fill: c.dim, anchor: 'end' });
+    let out = logo('LeetCode', 40, 30, 28, c.sq[3]) + text(82, 53, 'LeetCode', 28, { weight: 700, fill: c.head }) + rule(c, 40, 1240, 74) + text(1240, 53, `rank ${l.rank.toLocaleString('en-US')}`, 20, { fill: c.dim, anchor: 'end' });
     const max = Math.max(...l.solved.map(s => s[1]));
     l.solved.forEach(([name, v], i) => {
       const x = 40 + i * 408, cells = Math.max(1, Math.round(v / max * 16));
@@ -237,7 +235,7 @@ const streak = theme => {
 @keyframes fly{0%,${pc(START)}%{transform:none}${pc(START + end * STEP)}%,90%{transform:translateX(${end * 15.5}px)}100%{transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`;
     out += `<g class="plane"><path d="M36.5 232l4 14 14 10v5l-14-4-1 9 5 4v3l-8-2-8 2v-3l5-4-1-9-14 4v-5l14-10z" fill="${c.text}"/></g>`;
-    out += text(30, 45, 'Contribution strike: the past year', 20, { weight: 700 });
+    out += text(30, 38, 'Contribution strike: the past year', 20, { weight: 700, fill: c.head }) + rule(c, 30, 855, 54);
     [['total contributions', data.total, 'past year'], ['current streak', `${cur.length} days`, range(cur)], ['longest streak', `${best.length} days`, range(best)]].forEach(([label, v, sub], i) => {
       const y = 50 + i * 82;
       out += text(900, y, label, 15, { fill: c.dim }) + text(900, y + 30, v, 28, { weight: 700 }) + text(900, y + 50, sub, 13, { fill: c.dim });
@@ -247,7 +245,7 @@ const streak = theme => {
 };
 
 const heading = theme => card(1280, 100, theme, 'Projects', (c, text) =>
-  [0, 1, 2, 3, 4].map(i => rect(36 + i * 28, 40, 21, 21, c.sq[i], anim(i * 0.15))).join('') + text(190, 62, 'Projects', 34, { weight: 700 }));
+  [0, 1, 2, 3, 4].map(i => rect(36 + i * 28, 40, 21, 21, c.sq[i], anim(i * 0.15))).join('') + text(190, 62, 'Projects', 34, { weight: 700, fill: c.head }) + rule(c, 400, 1244, 51));
 
 function wrap(str, max) {
   const lines = [''];
