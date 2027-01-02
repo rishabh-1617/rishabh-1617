@@ -14,7 +14,7 @@
 <a href="https://leetcode.com/u/rishabh1617/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/leetcode-dark.svg"><img src="profile/cards/leetcode-light.svg" width="100%" alt="LeetCode as of 1 Jan 2027: 229 Python3, 19 PostgreSQL, 7 Pandas problems solved, rank 656884"></picture></a>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Plane game on the contribution graph: 1006 contributions in the past year, current streak 19 days, longest 47 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Plane game on the contribution graph: 1011 contributions in the past year, current streak 19 days, longest 47 days"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
